@@ -1,0 +1,148 @@
+local fenv = getfenv()
+local UserInputService = game:GetService("UserInputService")
+local CoreGui = game:GetService("CoreGui")
+local TweenService = game:GetService("TweenService")
+local Players = game:GetService("Players")
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "SouthBronxKeySystem"
+ScreenGui.ResetOnSpawn = false
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+ScreenGui.Parent = game:GetService("CoreGui")
+local Frame = Instance.new("Frame")
+Frame.Name = "MainFrame"
+Frame.Size = UDim2.new(0, 420, 0, 230)
+Frame.Position = UDim2.new(0.5, -210, 0.5, -115)
+Frame.BackgroundColor3 = Color3.fromRGB(18, 18, 20)
+Frame.BorderSizePixel = 0
+Frame.Parent = ScreenGui
+local UICorner = Instance.new("UICorner")
+UICorner.CornerRadius = UDim.new(0, 12)
+UICorner.Parent = Frame
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Color = Color3.fromRGB(60, 60, 65)
+UIStroke.Thickness = 1.5
+UIStroke.Parent = Frame
+local Frame2 = Instance.new("Frame")
+Frame2.Size = UDim2.new(1, 0, 0, 4)
+Frame2.Position = UDim2.new(0, 0, 0, 0)
+Frame2.BackgroundColor3 = Color3.fromRGB(220, 50, 50)
+Frame2.BorderSizePixel = 0
+Frame2.Parent = Frame
+local UICorner2 = Instance.new("UICorner")
+UICorner2.CornerRadius = UDim.new(0, 12)
+UICorner2.Parent = Frame2
+local TextLabel = Instance.new("TextLabel")
+TextLabel.Size = UDim2.new(1, 0, 0, 40)
+TextLabel.Position = UDim2.new(0, 0, 0, 16)
+TextLabel.BackgroundTransparency = 1
+TextLabel.Text = "SOUTHBRONX THE TRENCHES SCRIPT"
+TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.Font = Enum.Font.GothamBold
+TextLabel.TextSize = 20
+TextLabel.Parent = Frame
+local TextLabel2 = Instance.new("TextLabel")
+TextLabel2.Size = UDim2.new(1, 0, 0, 20)
+TextLabel2.Position = UDim2.new(0, 0, 0, 52)
+TextLabel2.BackgroundTransparency = 1
+TextLabel2.Text = "made by Sleepinhell"
+TextLabel2.TextColor3 = Color3.fromRGB(160, 160, 165)
+TextLabel2.Font = Enum.Font.Gotham
+TextLabel2.TextSize = 13
+TextLabel2.Parent = Frame
+local TextBox = Instance.new("TextBox")
+TextBox.Size = UDim2.new(1, -40, 0, 40)
+TextBox.Position = UDim2.new(0, 20, 0, 90)
+TextBox.BackgroundColor3 = Color3.fromRGB(28, 28, 32)
+TextBox.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextBox.PlaceholderText = "Enter your key here..."
+TextBox.PlaceholderColor3 = Color3.fromRGB(120, 120, 125)
+TextBox.Text = ""
+TextBox.Font = Enum.Font.Gotham
+TextBox.TextSize = 14
+TextBox.ClearTextOnFocus = false
+TextBox.Parent = Frame
+local UICorner3 = Instance.new("UICorner")
+UICorner3.CornerRadius = UDim.new(0, 8)
+UICorner3.Parent = TextBox
+local UIStroke2 = Instance.new("UIStroke")
+UIStroke2.Color = Color3.fromRGB(60, 60, 65)
+UIStroke2.Thickness = 1
+UIStroke2.Parent = TextBox
+local TextLabel3 = Instance.new("TextLabel")
+TextLabel3.Size = UDim2.new(1, -40, 0, 20)
+TextLabel3.Position = UDim2.new(0, 20, 0, 135)
+TextLabel3.BackgroundTransparency = 1
+TextLabel3.Text = ""
+TextLabel3.TextColor3 = Color3.fromRGB(255, 90, 90)
+TextLabel3.Font = Enum.Font.Gotham
+TextLabel3.TextSize = 13
+TextLabel3.Parent = Frame
+local TextButton = Instance.new("TextButton")
+TextButton.Size = UDim2.new(0.5, -25, 0, 44)
+TextButton.Position = UDim2.new(0, 20, 0, 165)
+TextButton.BackgroundColor3 = Color3.fromRGB(220, 50, 50)
+TextButton.Text = "Check Key"
+TextButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton.Font = Enum.Font.GothamBold
+TextButton.TextSize = 15
+TextButton.AutoButtonColor = false
+TextButton.Parent = Frame
+local UICorner4 = Instance.new("UICorner")
+UICorner4.CornerRadius = UDim.new(0, 8)
+UICorner4.Parent = TextButton
+local TextButton2 = Instance.new("TextButton")
+TextButton2.Size = UDim2.new(0.5, -25, 0, 44)
+TextButton2.Position = UDim2.new(0.5, 5, 0, 165)
+TextButton2.BackgroundColor3 = Color3.fromRGB(45, 45, 50)
+TextButton2.Text = "Copy Link"
+TextButton2.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton2.Font = Enum.Font.GothamBold
+TextButton2.TextSize = 15
+TextButton2.AutoButtonColor = false
+TextButton2.Parent = Frame
+local UICorner5 = Instance.new("UICorner")
+UICorner5.CornerRadius = UDim.new(0, 8)
+UICorner5.Parent = TextButton2
+local UIStroke3 = Instance.new("UIStroke")
+UIStroke3.Color = Color3.fromRGB(70, 70, 75)
+UIStroke3.Thickness = 1
+UIStroke3.Parent = TextButton2
+TextButton:Connect(function(arg1)
+    local TweenService = game:GetService("TweenService"):Create(TextButton, TweenInfo.new(0.15), {
+            BackgroundColor3 = Color3.fromRGB(190, 35, 35)
+        })
+    local play = TweenService:Play()
+end)
+TextButton:Connect(function(arg1, arg2, arg3, arg4, arg5)
+    local TweenService2 = game:GetService("TweenService"):Create(TextButton, TweenInfo.new(0.15), {
+            BackgroundColor3 = Color3.fromRGB(220, 50, 50)
+        })
+    local play2 = TweenService2:Play()
+end)
+TextButton2:Connect(function(arg1)
+    local TweenService3 = game:GetService("TweenService"):Create(TextButton2, TweenInfo.new(0.15), {
+            BackgroundColor3 = Color3.fromRGB(60, 60, 65)
+        })
+    local play3 = TweenService3:Play()
+end)
+TextButton2:Connect(function(arg1, arg2, arg3, arg4, arg5)
+    local TweenService4 = game:GetService("TweenService"):Create(TextButton2, TweenInfo.new(0.15), {
+            BackgroundColor3 = Color3.fromRGB(45, 45, 50)
+        })
+    local play4 = TweenService4:Play()
+end)
+TextButton2:Connect(function(arg1, arg2)
+    setclipboard('None as yet -- changed discord')
+    TextLabel3.TextColor3 = Color3.fromRGB(120, 220, 120)
+    TextLabel3.Text = "Link copied to clipboard!"
+    task.delay(2, function(arg1)
+            TextLabel3.Text = ""
+        end)
+end)
+TextButton:Connect(function(arg1, arg2, arg3, arg4)
+    TextLabel3.TextColor3 = Color3.fromRGB(255, 90, 90)
+    TextLabel3.Text = "Invalid key. Try again."
+end)
+Frame:Connect(function(arg1, arg2, arg3, arg4, arg5) --[[ Fail to get function body!! ]] end)
+Frame:Connect(function(arg1, arg2, arg3, arg4, arg5, arg6) --[[ Fail to get function body!! ]] end)
+game:GetService("UserInputService").InputChanged:Connect(function(arg1, arg2, arg3) --[[ Fail to get function body!! ]] end)
